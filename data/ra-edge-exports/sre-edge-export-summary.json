@@ -1,6 +1,6 @@
 {
   "schema_version": "ra.edge_export_summary.v1",
-  "generated_time_utc": "2026-12-05T07:04:45Z",
+  "generated_time_utc": "2026-12-05T20:12:13Z",
   "source_node": "sovereign-reality-engine",
   "target_graph": "resolution-assurance-protocol/data/graph",
   "packet_count": 6,
@@ -8,5 +8,5 @@
   "last_audit_hash": null,
   "privacy": "metadata_only",
   "raw_private_data_moved": false,
-  "export_hash_sha256": "10a9259f1e39dcc558b0fd6407793358200c839bb57b226e3bc3b291a6921c7a"
+  "export_hash_sha256": "e08f20a4ae53b03ddf84d110013bbc4eae69ad60bda77b0af6c20361a2b7eac9"
 }
